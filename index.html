@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warung Makan Sederhana - Daftar Menu</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body {
+            background: linear-gradient(135deg, #fff8e1, #ffecb3);
+            min-height: 100vh;
+            padding: 20px 15px;
+        }
+        .container {
+            max-width: 650px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 30px 25px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            border-top: 6px solid #e65100;
+        }
+        h1 {
+            color: #e65100;
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+        .tagline {
+            text-align: center;
+            color: #795548;
+            margin-bottom: 25px;
+            font-size: 15px;
+        }
+        .kategori {
+            font-size: 18px;
+            font-weight: bold;
+            color: #d84315;
+            margin: 20px 0 10px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid #ffcc80;
+        }
+        .menu-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 8px;
+            border-bottom: 1px dashed #e0e0e0;
+            font-size: 16px;
+            transition: 0.2s;
+        }
+        .menu-item:hover {
+            background: #fff3e0;
+            border-radius: 8px;
+        }
+        .menu-img {
+            width: 55px;
+            height: 55px;
+            border-radius: 10px;
+            object-fit: cover;
+            border: 1px solid #ffcc80;
+        }
+        .info { flex: 1; }
+        .nama { color: #333; }
+        .harga { font-weight: bold; color: #e64a19; }
+        .qr-section {
+            text-align: center;
+            margin-top: 25px;
+            padding-top: 20px;
+            border-top: 2px dashed #ffcc80;
+        }
+        .qr-code {
+            width: 150px;
+            height: 150px;
+            border-radius: 12px;
+            border: 2px solid #e65100;
+            padding: 5px;
+            background: #fff;
+        }
+        .qr-title {
+            font-size: 14px;
+            font-weight: bold;
+            color: #e65100;
+            margin-bottom: 8px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 13px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🍛 WARUNG MAKAN SEDERHANA</h1>
+        <p class="tagline">Masakan Rumahan • Lezat • Harga Bersahabat</p>
+        <div class="kategori">🍚 Makanan</div>
+        <div class="menu-item">
+            <img class="menu-img" src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=100&h=100&fit=crop" alt="Nasi Putih">
+            <div class="info"><div class="nama">1. Nasi Putih</div></div>
+            <div class="harga">Rp 5.000</div>
+        </div>
+        <div class="menu-item">
+            <img class="menu-img" src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=100&h=100&fit=crop" alt="Nasi Goreng Biasa">
+            <div class="info"><div class="nama">2. Nasi Goreng Biasa</div></div>
+            <div class="harga">Rp 12.000</div>
+        </div>
+        <div class="menu-item">
+            <img class="menu-img" src="https://images.unsplash.com/photo-1596797038530-2c107229654b?w=100&h=100&fit=crop" alt="Nasi Goreng Spesial">
+            <div class="info"><div class="nama">3. Nasi Goreng Spesial</div></div>
+            <div class="harga">Rp 18.000</div>
+        </div>
+        <div class="menu-item">
+            <img class="menu-img" src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=100&h=100&fit=crop" alt="Mie Rebus">
+            <div class="info"><div class="nama">4. Mie Rebus</div></div>
+            <div class="harga">Rp 10.000</div>
+        </div>
+        <div class="menu-item">
+            <img class="menu-img" src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=100&h=100&fit=crop" alt="Ayam Bakar">
+            <div class="info"><div class="nama">5. Ayam Bakar</div></div>
+            <div class="harga">Rp 17.000</div>
+        </div>
+        <div class="menu-item">
+            <img class="menu-img" src="https://images.unsplash.com/photo-1544943910-4c1dc44aab44?w=100&h=100&fit=crop" alt="Ikan Lele Goreng">
+            <div class="info"><div class="nama">6. Ikan Lele Goreng</div></div>
+            <div class="harga">Rp 12.000</div>
+        </div>
+        <div class="menu-item">
+            <img class="menu-img" src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=100&h=100&fit=crop" alt="Sayur Asem">
+            <div class="info"><div class="nama">7. Sayur Asem</div></div>
+            <div class="harga">Rp 8.000</div>
+        </div>
+        <div class="menu-item">
+            <img class="menu-img" src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=100&h=100&fit=crop" alt="Sayur Lodeh">
+            <div class="info"><div class="nama">8. Sayur Lodeh</div></div>
+            <div class="harga">Rp 8.000</div>
+        </div>
+        <div class="menu-item">
+            <img class="menu-img" src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=100&h=100&fit=crop" alt="Tempe & Tahu Goreng">
+            <div class="info"><div class="nama">9. Tempe & Tahu Goreng</div></div>
+            <div class="harga">Rp 2.000/buah</div>
+        </div>
+        <div class="kategori">🥤 Minuman</div>
+        <div class="menu-item">
+            <img class="menu-img" src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=100&h=100&fit=crop" alt="Es Teh">
+            <div class="info"><div class="nama">10. Es Teh Manis / Tawar</div></div>
+            <div class="harga">Rp 3.000</div>
+        </div>
+        <div class="menu-item">
+            <img class="menu-img" src="https://images.unsplash.com/photo-1580822184713-fc5400e7fe10?w=100&h=100&fit=crop" alt="Es Jeruk">
+            <div class="info"><div class="nama">11. Es Jeruk Segar</div></div>
+            <div class="harga">Rp 5.000</div>
+        </div>
+        <div class="qr-section">
+            <div class="qr-title">📱 Pindai QR Code untuk Pembayaran / Info</div>
+            <img class="qr-code" src="data:image/png;base64,iVBORw0KGgoAAAANSUheader... [QR Code Data]" alt="QR Code Menu">
+        </div>
+        <div class="footer">📍 Melayani dengan sepenuh hati • Buka Pagi Sampai Malam</div>
+    </div>
+</body>
+</html>
